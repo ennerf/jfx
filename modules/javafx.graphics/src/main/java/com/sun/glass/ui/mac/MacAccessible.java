@@ -58,6 +58,7 @@ import us.hebi.graalvm.reachability.annotations.Reachable;
  *
  */
 @Reachable(jniAccessible = true)
+@Reachable(jniAccessible = true, classes = Enum.class) // mac/GlassAccessible.m
 final class MacAccessible extends Accessible {
 
     private native static void _initIDs();
