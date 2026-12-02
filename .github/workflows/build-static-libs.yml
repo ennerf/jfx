@@ -47,16 +47,16 @@ jobs:
             runner: macos-15-intel
             xcode: /Applications/Xcode_16.0.app/Contents/Developer
           - target: darwin-aarch64
-            runner: macos-14
-            xcode: /Applications/Xcode_15.4.app/Contents/Developer
+            runner: macos-15
+            xcode: /Applications/Xcode_16.0.app/Contents/Developer
           - target: windows-x86_64
             runner: windows-2022
           - target: android-aarch64
             runner: ubuntu-22.04
           - target: ios-arm64
-            runner: macos-14
+            runner: macos-15
           - target: ios-arm64-simulator
-            runner: macos-14
+            runner: macos-15
 
     steps:
       - name: Checkout the source
