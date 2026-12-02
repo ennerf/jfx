@@ -62,9 +62,10 @@ import javafx.scene.Scene;
 import us.hebi.graalvm.reachability.annotations.Reachable;
 
 @Reachable(classes = PreviewFeature.class, classNames = {
+        // Omit entries that would pull in Swing / AWT (manually register for --exact-reachability-metadata tests)
+        // "javafx.embed.swt.FXCanvas", "javax.swing.JComponent", "javafx.embed.swing.JFXPanel", },
         "javafx.stage.Stage", "javafx.scene.control.Control", "javafx.scene.media.MediaView",
-        "javafx.scene.web.WebView", "javafx.embed.swt.FXCanvas", "javax.swing.JComponent",
-        "javafx.embed.swing.JFXPanel", "javafx.fxml.FXMLLoader", "javax.xml.stream.XMLInputFactory" },
+        "javafx.scene.web.WebView", "javafx.fxml.FXMLLoader", "javax.xml.stream.XMLInputFactory" },
         memberAccess = {})
 public class PlatformImpl {
 
